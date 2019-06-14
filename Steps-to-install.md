@@ -19,3 +19,31 @@ Then
 > ./wetter
 
 Profit? 
+
+
+Alpha Note: 
+
+Structure is all messed up and is not expected to stay the same
+
+|eve-wetter
+ wetter
+ |backups
+  .keep
+ |application
+  |ui
+   |resources
+    |media
+     |animations
+      <weather animations>
+     |images
+      <program static images>
+   |gtk
+    wetter_main.ui
+   |wetter
+ |conf
+  settings.conf
+  stats.conf
+  stats.disabled # Lockfile for stats sharing opt-out
+ Gemfile
+
+   
